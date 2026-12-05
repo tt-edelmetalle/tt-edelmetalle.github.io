@@ -1,11 +1,11 @@
 {
   "fetched_from": "goldapi.io",
-  "updated_at": "2026-12-04T22:56:39.847Z",
+  "updated_at": "2026-12-05T05:39:00.356Z",
   "rates": {
     "gold": {
       "per_oz": 3505.325,
       "raw": {
-        "timestamp": 1796424859,
+        "timestamp": 1796448175,
         "metal": "XAU",
         "currency": "EUR",
         "exchange": "FOREXCOM",
@@ -33,7 +33,7 @@
     "silver": {
       "per_oz": 42.82135,
       "raw": {
-        "timestamp": 1796421551,
+        "timestamp": 1796448281,
         "metal": "XAG",
         "currency": "EUR",
         "exchange": "SAXO",
@@ -61,7 +61,7 @@
     "platinum": {
       "per_oz": 1263.32,
       "raw": {
-        "timestamp": 1796424027,
+        "timestamp": 1796448487,
         "metal": "XPT",
         "currency": "EUR",
         "exchange": "IDC",
@@ -89,7 +89,7 @@
     "palladium": {
       "per_oz": 893,
       "raw": {
-        "timestamp": 1796424028,
+        "timestamp": 1796448487,
         "metal": "XPD",
         "currency": "EUR",
         "exchange": "IDC",
