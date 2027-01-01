@@ -1,11 +1,11 @@
 {
   "fetched_from": "goldapi.io",
-  "updated_at": "2027-01-01T04:57:15.239Z",
+  "updated_at": "2027-01-01T16:16:50.867Z",
   "rates": {
     "gold": {
       "per_oz": 3388.98,
       "raw": {
-        "timestamp": 1798778764,
+        "timestamp": 1798819928,
         "metal": "XAU",
         "currency": "EUR",
         "exchange": "FOREXCOM",
@@ -33,19 +33,19 @@
     "silver": {
       "per_oz": 40.0898,
       "raw": {
-        "timestamp": 1798772547,
+        "timestamp": 1798815747,
         "metal": "XAG",
         "currency": "EUR",
         "exchange": "SAXO",
         "symbol": "SAXO:XAGEUR",
-        "prev_close_price": 38.2059,
-        "open_price": 38.2059,
-        "low_price": 37.88945,
-        "high_price": 40.86805,
-        "open_time": 1798675200,
+        "prev_close_price": 40.0898,
+        "open_price": 40.0898,
+        "low_price": 40.0898,
+        "high_price": 40.0898,
+        "open_time": 1798761600,
         "price": 40.0898,
-        "ch": 1.8839,
-        "chp": 4.93,
+        "ch": 0,
+        "chp": 0,
         "ask": 40.2399,
         "bid": 39.9397,
         "price_gram_24k": 1.2889,
@@ -61,7 +61,7 @@
     "platinum": {
       "per_oz": 1370.86,
       "raw": {
-        "timestamp": 1798768239,
+        "timestamp": 1798811439,
         "metal": "XPT",
         "currency": "EUR",
         "exchange": "IDC",
@@ -89,7 +89,7 @@
     "palladium": {
       "per_oz": 901.12,
       "raw": {
-        "timestamp": 1798768239,
+        "timestamp": 1798811439,
         "metal": "XPD",
         "currency": "EUR",
         "exchange": "IDC",
